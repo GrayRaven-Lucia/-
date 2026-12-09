@@ -9,27 +9,24 @@ if not exist "%CSC%" (
   exit /b 1
 )
 
-echo [1/6] launcher.exe
+echo [1/5] launcher.exe
 "%CSC%" /nologo /target:winexe /out:launcher.exe src\Launcher.cs
 if errorlevel 1 exit /b 1
 
-echo [2/6] tray-keeper.exe
+echo [2/5] tray-keeper.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:tray-keeper.exe src\TrayKeeper.cs
 if errorlevel 1 exit /b 1
 
-echo [3/6] installer.exe
+echo [3/5] installer.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /r:Microsoft.CSharp.dll /out:installer.exe src\Installer.cs
 if errorlevel 1 exit /b 1
 
-echo [4/6] pet-bubble.exe
-"%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:pet-bubble.exe src\PetBubble.cs
-if errorlevel 1 exit /b 1
 
-echo [5/6] fs-watch.exe
+echo [4/5] fs-watch.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:fs-watch.exe src\FullScreenWatch.cs
 if errorlevel 1 exit /b 1
 
-echo [6/6] uninstall.exe
+echo [5/5] uninstall.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:uninstall.exe src\Uninstall.cs
 if errorlevel 1 exit /b 1
 
