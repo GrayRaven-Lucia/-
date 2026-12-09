@@ -1,0 +1,11 @@
+{
+  "GpuEnabled": false,
+  "AgentEnabled": true,
+  "AgentHarnessId": "dsh-desktop",
+  "AgentDailySpeech": true,
+  "AgentRespondToClick": true,
+  "SpeechMinMinutes": 15,
+  "AnimationIntervalSeconds": 40,
+  "HideOnFullscreen": true,
+  "CheckUpdatesOnStartup": false
+}

@@ -1,0 +1,23 @@
+# 构建产物
+*.exe
+*.dll
+*.pdb
+*.ico
+
+# 本体与素材（体积大，不属于本仓库）
+runtime/
+assets/fish/
+assets/fish-518-new/
+*.webm
+
+# 本地数据
+data/
+notes/
+*.log
+*.bak
+*.bak-*
+
+# 编辑器
+.vscode/
+.idea/
+*.user
