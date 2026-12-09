@@ -50,5 +50,5 @@
 
 ## 4. 本仓库
 
-- 原创部分：Copyright (c) 2026 把晴留在盛夏
+- 原创部分：Copyright (c) 2026 GrayRaven-Lucia
 - 许可：见 [LICENSE](LICENSE)

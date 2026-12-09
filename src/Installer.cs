@@ -251,7 +251,7 @@ class Installer : Form
                 {
                     k.SetValue("DisplayName", AppName);
                     k.SetValue("DisplayVersion", "1.1.5-shell");
-                    k.SetValue("Publisher", "把晴留在盛夏");
+                    k.SetValue("Publisher", "GrayRaven-Lucia");
                     k.SetValue("InstallLocation", target);
                     k.SetValue("DisplayIcon", Path.Combine(target, "runtime", "BigBlueFish.exe"));
                     if (File.Exists(un)) k.SetValue("UninstallString", "\"" + un + "\"");

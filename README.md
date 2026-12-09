@@ -42,7 +42,7 @@
 
 # 开发者信息
 
-- 作者：把晴留在盛夏
+- 作者：GrayRaven-Lucia
 - 仓库：本仓库
 - 联系方式：通过 GitHub Issue
 
@@ -60,7 +60,7 @@
 # 许可证说明
 
 - **本仓库的原创部分**（`src/`、`scripts/`、`assets/greets/`、`config/`、文档）：
-  Copyright (c) 2026 把晴留在盛夏，遵循 [LICENSE](LICENSE)（非商业使用，保留署名）
+  Copyright (c) 2026 GrayRaven-Lucia，遵循 [LICENSE](LICENSE)（非商业使用，保留署名）
 
 - **第三方部分**各自遵循原许可：
   - 本体：Apache-2.0，全文见 [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0)
