@@ -100,18 +100,6 @@ class Launcher
 try { Process.Start(new ProcessStartInfo(exe) { WorkingDirectory = Path.GetDirectoryName(exe) }); }
         catch { }
 
-        // 点击气泡（左键/右键点它说一句）：不在跑就拉起来
-        try
-        {
-            bool running = Process.GetProcessesByName("pet-bubble").Length > 0;
-            if (!running)
-            {
-                string helper = Path.Combine(Dir, "pet-bubble.exe");
-                if (File.Exists(helper))
-                    Process.Start(new ProcessStartInfo(helper) { WorkingDirectory = Dir });
-            }
-        }
-        catch { }
     }
 
     static bool WriteSlot(byte[] buf, int off, int bytes, string text)

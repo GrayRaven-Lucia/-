@@ -33,9 +33,6 @@ set CSC=C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
   /r:Microsoft.CSharp.dll ^
   /out:installer.exe src\Installer.cs
 
-%CSC% /target:winexe ^
-  /r:System.Windows.Forms.dll /r:System.Drawing.dll ^
-  /out:pet-bubble.exe src\PetBubble.cs
 
 %CSC% /target:winexe ^
   /r:System.Windows.Forms.dll /r:System.Drawing.dll ^
@@ -48,13 +45,10 @@ set CSC=C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
 D:\Pet\
   launcher.exe
   tray-keeper.exe
-  pet-bubble.exe
   fs-watch.exe
   assets\greets\
     tails.txt          上线尾巴（每条 11 字，必须"好"开头）
     byes.txt           下线整句（每条 12 字）
-    click-left.txt     左键说的话
-    click-right.txt    右键说的话
   runtime\             本体
 ```
 
