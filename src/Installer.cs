@@ -1,4 +1,4 @@
-﻿// 大肥鱼桌宠 · 安装程序
+// 大肥鱼桌宠 · 安装程序
 // 单文件：exe 末尾附着 zip（标记 BFPAYLOAD1），运行时从自身尾部取出解压
 // 不收集、不写入任何本机信息；装完只写 3 样东西：
 //   1) 程序文件到用户选的目录
@@ -16,7 +16,7 @@ using System.Windows.Forms;
 class Installer : Form
 {
     const string MARKER = "BFPAYLOAD1";
-    const string AppName = "大肥鱼桌宠";
+    const string AppName = "大肥鱼桌宠-集成版";
 
     TextBox txtPath;
     Button btnInstall;
@@ -232,7 +232,7 @@ class Installer : Form
             catch { }
 
             // 装完只拉起托盘（桌宠本体等用户双击托盘再出来）
-            foreach (string helper in new string[] { "update-stub.exe", "tray-keeper.exe", "fs-watch.exe" })
+            foreach (string helper in new string[] { "tray-keeper.exe", "fs-watch.exe" })
             {
                 try
                 {

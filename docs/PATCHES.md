@@ -52,19 +52,3 @@ dll 里同一句话存了两份（一处给菜单，一处给退出流程）。
 
 注意：直接指向一个空端口是不行的，会弹"目标计算机积极拒绝"。
 必须让它拿到一份格式正确的响应。
-
-## 假服务器怎么工作
-
-`update-stub.exe` 监听 `127.0.0.1:8099`，任何请求都回一份 GitHub releases 格式的 JSON：
-
-1. 启动时读 `release-stub.json`（一份真实的 GitHub 响应，只把版本号改成当前版本）
-2. 再去读 `runtime/BigBlueFish.exe` 的 FileVersion，把 `tag_name` 和顶层 `name` 换成实际版本
-3. 只替换第一处 `"name"` —— assets 里每个文件也有 name 字段，全换会改烂（踩过）
-
-这样点"检查更新"时程序会认为已是最新，不联网、不弹错。
-
-`slot-offsets.json` 的格式：
-
-```json
-{ "greet": 372033, "bye1": 372341, "bye2": 418505 }
-```

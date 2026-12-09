@@ -141,7 +141,7 @@ class TrayKeeper : Form
         {
             if (Process.GetProcessesByName("BigBlueFish").Length == 0) return;
 
-            foreach (string n in new string[] { "update-stub", "fs-watch" })
+            foreach (string n in new string[] { "fs-watch" })
             {
                 if (Process.GetProcessesByName(n).Length > 0) continue;
                 string exe = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, n + ".exe");

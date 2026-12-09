@@ -1,4 +1,4 @@
-﻿// 大肥鱼桌宠 · 启动器（装在用户电脑上，双击桌面图标就是跑它）
+// 大肥鱼桌宠 · 启动器（装在用户电脑上，双击桌面图标就是跑它）
 // 每次启动：从词库随机挑一句上下线提示写进 DLL，再启动桌宠
 // 不联网、不读用户数据
 using System;
@@ -92,7 +92,6 @@ class Launcher
         // 先把几个后台小工具带起来（隐藏运行、单实例，重复调用没副作用）
         // 顺序很重要：这一步必须在"本体已在跑就退出"之前，
         // 否则本体开着、某个小工具被杀了，再点托盘也补不回来
-        EnsureHelper("update-stub.exe", "update-stub");
         EnsureHelper("tray-keeper.exe", "tray-keeper");
         EnsureHelper("fs-watch.exe", "fs-watch");
 

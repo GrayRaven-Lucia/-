@@ -61,7 +61,7 @@ class Uninstall : Form
         try
         {
             // 1. 先把进程都停掉
-            foreach (string n in new string[] { "BigBlueFish", "tray-keeper", "fs-watch", "update-stub", "settings-lock", "pet-bubble" })
+            foreach (string n in new string[] { "BigBlueFish", "tray-keeper", "fs-watch", "settings-lock", "pet-bubble" })
                 Kill(n);
 
             // 2. 快捷方式

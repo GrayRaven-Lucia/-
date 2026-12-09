@@ -9,31 +9,27 @@ if not exist "%CSC%" (
   exit /b 1
 )
 
-echo [1/7] launcher.exe
+echo [1/6] launcher.exe
 "%CSC%" /nologo /target:winexe /out:launcher.exe src\Launcher.cs
 if errorlevel 1 exit /b 1
 
-echo [2/7] tray-keeper.exe
+echo [2/6] tray-keeper.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:tray-keeper.exe src\TrayKeeper.cs
 if errorlevel 1 exit /b 1
 
-echo [3/7] installer.exe
+echo [3/6] installer.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /r:Microsoft.CSharp.dll /out:installer.exe src\Installer.cs
 if errorlevel 1 exit /b 1
 
-echo [4/7] pet-bubble.exe
+echo [4/6] pet-bubble.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:pet-bubble.exe src\PetBubble.cs
 if errorlevel 1 exit /b 1
 
-echo [5/7] fs-watch.exe
+echo [5/6] fs-watch.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:fs-watch.exe src\FullScreenWatch.cs
 if errorlevel 1 exit /b 1
 
-echo [6/7] update-stub.exe
-"%CSC%" /nologo /target:winexe /out:update-stub.exe src\UpdateStub.cs
-if errorlevel 1 exit /b 1
-
-echo [7/7] uninstall.exe
+echo [6/6] uninstall.exe
 "%CSC%" /nologo /target:winexe /r:System.Windows.Forms.dll /r:System.Drawing.dll /out:uninstall.exe src\Uninstall.cs
 if errorlevel 1 exit /b 1
 
