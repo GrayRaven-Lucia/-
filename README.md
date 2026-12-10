@@ -43,7 +43,7 @@
 | ![说话](docs/images/02-speech.png) | **她说话的样子**<br>平时会自己冒出一句话，内容跟时间、天气和当前在做什么有关。 |
 | ![菜单](docs/images/03-menu.png) | **右键菜单**<br>在她身上点右键：设置、天气、吐字测试、隐藏桌宠。 |
 | ![天气](docs/images/04-weather.png) | **天气**<br>开了自动天气之后，她会按当地天气提醒你穿衣、带伞。 |
-| ![连接模型](docs/images/05-agent.png) | **连接 Agent**<br>把桌宠接到本机的 DeepSeek Harness，点她就能直接对话；不接也能用本地词库说话。 |
+| ![连接模型](docs/images/05-agent.png) | **连接 Agent**<br>把桌宠接到本机的 DeepSeek Harness，点她就能直接对话。 |
 
 # 开发者信息
 
