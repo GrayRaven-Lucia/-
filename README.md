@@ -37,11 +37,9 @@
 
 # 演示视频
 
-点下面的链接可以直接在浏览器里播放（约 1 分半，720p）：
+[在 Releases 里下载演示视频](https://github.com/GrayRaven-Lucia/big-fish-pet-shell/releases/download/v1.1.5/demo.mp4)
 
-[docs/demo.mp4](docs/demo.mp4)
-
-内容：托盘启动、她说话、右键菜单、全屏自动隐藏。
+约 1 分半，720p，内容：托盘启动、她说话、右键菜单、全屏自动隐藏。
 
 # 项目截图
 

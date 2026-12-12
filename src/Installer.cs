@@ -117,7 +117,7 @@ class Installer : Form
         if (File.Exists(Path.Combine(target, "runtime", "BigBlueFish.exe")))
         {
             if (MessageBox.Show(
-                    "这个目录里已经有一份桌宠了。`n`n继续会覆盖程序文件（设置和聊天记录保留），要继续吗？",
+                    "这个目录里已经有一份桌宠了。\n\n继续会覆盖程序文件（设置和聊天记录保留），要继续吗？",
                     AppName, MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes)
             {
                 return;
@@ -286,7 +286,7 @@ class Installer : Form
 
             bar.Value = 100;
             lblStatus.Text = "装好了！";
-            MessageBox.Show("安装完成。`n`n右下角会出现一个托盘图标，双击它就能叫她出来。`n右键那个图标可以显示、隐藏或退出。", AppName, MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show("安装完成。\n\n右下角会出现一个托盘图标，双击它就能叫她出来。\n右键那个图标可以显示、隐藏或退出。", AppName, MessageBoxButtons.OK, MessageBoxIcon.Information);
             Close();
         }
         catch (Exception ex)
