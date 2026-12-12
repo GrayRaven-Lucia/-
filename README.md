@@ -35,7 +35,12 @@
 > 双击托盘会跑 `start-hidden.vbs` → `launcher.exe`，
 > 由启动器负责带起 `fs-watch` 并换词。
 
-# # 项目截图
+# # 演示视频
+
+[点击下载演示视频](https://github.com/GrayRaven-Lucia/big-fish-pet-shell/releases/download/v1.1.5/demo.mp4)
+
+约 1 分半，720p。内容：托盘启动、她说话、右键菜单、全屏自动隐藏。
+# 项目截图
 
 | | |
 | --- | --- |
