@@ -221,18 +221,28 @@ class Installer : Form
                 sm.Description = "双击托盘图标叫桌宠出来";
                 sm.Save();
 
-                // 开机启动只挂托盘；另外两个跟她一起起（由 launcher 带）
+                // 开机启动：托盘图标 + 更新检查替身
                 string startup = Environment.GetFolderPath(Environment.SpecialFolder.Startup);
                 dynamic bs = sh.CreateShortcut(Path.Combine(startup, "大肥鱼-托盘图标.lnk"));
                 bs.TargetPath = tray;
                 bs.WorkingDirectory = target;
                 bs.Description = AppName;
                 bs.Save();
+
+                string stub = Path.Combine(target, "update-stub.exe");
+                if (File.Exists(stub))
+                {
+                    dynamic ss = sh.CreateShortcut(Path.Combine(startup, "大肥鱼-更新替身.lnk"));
+                    ss.TargetPath = stub;
+                    ss.WorkingDirectory = target;
+                    ss.Description = "本地更新检查替身";
+                    ss.Save();
+                }
             }
             catch { }
 
             // 装完只拉起托盘（桌宠本体等用户双击托盘再出来）
-            foreach (string helper in new string[] { "tray-keeper.exe", "fs-watch.exe" })
+            foreach (string helper in new string[] { "update-stub.exe", "tray-keeper.exe", "fs-watch.exe" })
             {
                 try
                 {
