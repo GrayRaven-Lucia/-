@@ -161,7 +161,11 @@ class TrayKeeper : Form
         try
         {
             var ps = Process.GetProcessesByName("BigBlueFish");
-            icon.Text = ps.Length > 0 ? "大肥鱼（运行中）· 双击显示" : "大肥鱼（没在跑）· 双击启动";
+            bool running = ps.Length > 0;
+                // 本体自己也有托盘图标（叫「蓝色大肥鱼」）
+                // 她跑着的时候藏起我们这个，免得托盘出现两个一样的头像
+                if (running) { if (icon.Visible) icon.Visible = false; }
+                else { if (!icon.Visible) icon.Visible = true; icon.Text = "大肥鱼（没在跑）· 双击启动"; }
         }
         catch { }
     }
